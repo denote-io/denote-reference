@@ -4,7 +4,7 @@
     "sourceCommit": "8dee55f0757fbf0ee272f526ebb7e16356697bcc",
     "kind": "historical",
     "artifact": {
-      "url": "https://raw.githubusercontent.com/mbianchidev/denote/8dee55f0757fbf0ee272f526ebb7e16356697bcc/plugin-artifacts/denote.reference-0.1.0.tgz",
+      "url": "https://raw.githubusercontent.com/denote-io/denote/8dee55f0757fbf0ee272f526ebb7e16356697bcc/plugin-artifacts/denote.reference-0.1.0.tgz",
       "sha256": "9086c08e8f29a030e0d591f104de50c23e29ed0e3053374d3631d8739106d5ed",
       "sizeBytes": 15687
     }
@@ -15,7 +15,7 @@
     "kind": "source",
     "sourcePath": "plugins/reference",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.9.0/denote.reference-0.1.2.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.9.0/denote.reference-0.1.2.tgz",
       "sha256": "f8685b04180a2029d899c341ee0bd50ceb1ce4d44fe9d2c0bc069a57c77f38f9",
       "sizeBytes": 16084
     }
@@ -26,7 +26,7 @@
     "kind": "source",
     "sourcePath": "plugins/reference",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.8.3/denote.reference-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.8.3/denote.reference-0.1.1.tgz",
       "sha256": "2650f09ca8ae6f84a5a445e07cebb888613193d5e21621375ddb19bb6e398c3b",
       "sizeBytes": 16072
     }
@@ -37,7 +37,7 @@
     "kind": "source",
     "sourcePath": "plugins/reference",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.reference-0.1.3.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.reference-0.1.3.tgz",
       "sha256": "0b3e65d5272bb8199e28d16e70ecb2a7b0ea5055411eee8c381348ed16145d74",
       "sizeBytes": 16429
     }
