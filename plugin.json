@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.reference",
   "name": "Reference plugin",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Exercises the plugin lifecycle without adding a production feature.",
   "publisher": {
     "name": "Denote",
